@@ -6,8 +6,7 @@ await Actor.init();
 const input = await Actor.getInput() || {};
 const { searchQueries = [], maxItems = 50, proxyConfig } = input;
 
-// const proxyConfiguration = await Actor.createProxyConfiguration(proxyConfig);
-const proxyConfiguration = undefined;
+const proxyConfiguration = await Actor.createProxyConfiguration(proxyConfig);
 
 let itemCount = 0;
 
