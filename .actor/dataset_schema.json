@@ -1,0 +1,56 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "title": "URL",
+        "description": "URL of the scraped item"
+      },
+      "title": {
+        "type": "string",
+        "title": "Title",
+        "description": "Title of the product"
+      },
+      "subtitle": {
+        "type": "string",
+        "title": "Subtitle",
+        "description": "Subtitle or brief description"
+      },
+      "price": {
+        "type": "string",
+        "title": "Price",
+        "description": "Product price"
+      },
+      "reviews": {
+        "type": "integer",
+        "title": "Reviews",
+        "description": "Number of reviews"
+      },
+      "categories": {
+        "type": "array",
+        "title": "Categories",
+        "description": "Product categories",
+        "items": { "type": "string" }
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "title",
+          "subtitle",
+          "price",
+          "reviews"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}
